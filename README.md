@@ -1,4 +1,4 @@
-WP-Player V2.6.2
+WP-Player V2.6.3
 =========
 
 WP-Player 一个迷你歌曲播放器，支持多歌曲播放，支持使用网易云音乐, 虾米音乐, QQ音乐, 百度音乐歌曲地址, 也支持自定义上传音乐。
@@ -23,7 +23,10 @@ npm run build
 ### 声明
 本插件仅供个人学习研究使用，请勿作为各种商业用户，音乐版权归各音乐平台所有。
 
-### Update Ver 2.6.2 (2021-12-30) [@timk-lalala](https://github.com/timk-lalala)
+### Update Ver 2.6.3 (2025-09-01) [@Timk-ztls](https://github.com/Timk-ztls)
+1. 修复 PHP8.2 无法正常播放的问题
+
+### Update Ver 2.6.2 (2021-12-30) [@Timk-ztls](https://github.com/Timk-ztls)
 1. 修复 网易云音乐某些链接从http重写https的问题
 
 ### Update Ver 2.6.1 (2017-06-12)
